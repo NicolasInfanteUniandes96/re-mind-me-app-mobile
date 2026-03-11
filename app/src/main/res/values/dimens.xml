@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="rm_spacing_xs">8dp</dimen>
+    <dimen name="rm_spacing_sm">12dp</dimen>
+    <dimen name="rm_spacing_md">16dp</dimen>
+    <dimen name="rm_spacing_lg">24dp</dimen>
+    <dimen name="rm_radius_md">16dp</dimen>
+    <dimen name="rm_radius_lg">20dp</dimen>
+</resources>

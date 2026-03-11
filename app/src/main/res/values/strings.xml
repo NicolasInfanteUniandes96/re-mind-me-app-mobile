@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Re-Mind Me</string>
+
+    <string name="my_alarms_title">Mis alarmas</string>
+    <string name="new_alarm_title">Nueva alarma</string>
+    <string name="active_alarm_title">Despertar</string>
+    <string name="active_alarm_days">Lunes a Viernes</string>
+
+    <string name="alarm_label_wakeup">DESPERTAR</string>
+    <string name="alarm_label_medication">MEDICAMENTO</string>
+    <string name="alarm_label_meeting">REUNIÓN</string>
+
+    <string name="alarm_time_1">06:30</string>
+    <string name="alarm_time_2">09:00</string>
+    <string name="alarm_time_3">14:00</string>
+
+    <string name="alarm_days_weekdays">Lunes a Viernes</string>
+    <string name="alarm_days_daily">Todos los días</string>
+    <string name="alarm_days_today">Hoy</string>
+
+    <string name="new_alarm_name_label">Nombre de la alarma</string>
+    <string name="new_alarm_name_hint">Ej: Despertar</string>
+    <string name="new_alarm_time_label">Hora</string>
+    <string name="new_alarm_time_hint">Seleccionar hora</string>
+    <string name="new_alarm_context_label">Contexto</string>
+    <string name="new_alarm_context_hint">Ej: Revisar correos antes de la reunión</string>
+    <string name="new_alarm_priority_label">Prioridad</string>
+    <string name="new_alarm_priority_value">Alta prioridad</string>
+
+    <string name="cta_new_alarm">CREAR ALARMA</string>
+    <string name="cta_save_mock">GUARDAR ALARMA</string>
+    <string name="cta_snooze">POSPONER</string>
+    <string name="cta_stop">APAGAR ALARMA</string>
+    <string name="cta_back">Volver</string>
+    <string name="toggle_on">Activa</string>
+    <string name="toggle_off">Inactiva</string>
+</resources>

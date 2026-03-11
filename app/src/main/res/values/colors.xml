@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rm_primary">#7C3AED</color>
+    <color name="rm_primary_accent">#9333EA</color>
+    <color name="rm_primary_soft">#A855F7</color>
+
+    <color name="rm_secondary">#06B6D4</color>
+    <color name="rm_secondary_accent">#22D3EE</color>
+    <color name="rm_secondary_soft">#67E8F9</color>
+
+    <color name="rm_alert">#EF4444</color>
+    <color name="rm_alert_soft">#F87171</color>
+    <color name="rm_alert_pale">#FCA5A5</color>
+
+    <color name="rm_background">#0A0A0F</color>
+    <color name="rm_surface">#18181B</color>
+    <color name="rm_border">#27272A</color>
+
+    <color name="rm_text_primary">#FAFAFA</color>
+    <color name="rm_text_secondary">#A1A1AA</color>
+    <color name="rm_disabled">#52525B</color>
+
+    <color name="rm_black">#000000</color>
+    <color name="rm_transparent">#00000000</color>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ReMindMemobile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/rm_primary</item>
+        <item name="colorPrimaryVariant">@color/rm_primary_accent</item>
+        <item name="colorOnPrimary">@color/rm_text_primary</item>
+
+        <item name="colorSecondary">@color/rm_secondary</item>
+        <item name="colorSecondaryVariant">@color/rm_secondary_accent</item>
+        <item name="colorOnSecondary">@color/rm_black</item>
+
+        <item name="colorSurface">@color/rm_surface</item>
+        <item name="colorOnSurface">@color/rm_text_primary</item>
+        <item name="colorError">@color/rm_alert</item>
+        <item name="colorOnError">@color/rm_text_primary</item>
+
+        <item name="android:windowBackground">@color/rm_background</item>
+        <item name="android:statusBarColor">@color/rm_background</item>
+        <item name="android:navigationBarColor">@color/rm_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="colorControlActivated">@color/rm_secondary</item>
+    </style>
+</resources>
