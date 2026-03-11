@@ -3,7 +3,10 @@
 Prototipo academico de alta fidelidad para Android Studio, orientado a UX/UI.
 
 ## Motivo del proyecto
-Muchas alarmas solo muestran la hora, pero no explican con claridad:
+Los usuarios utilizan la aplicación de alarmas como una herramienta de
+recordatorio y organización, pero cuando la alarma suena no recuerdan el
+contexto ni la acción asociada, lo que genera confusión, frustración y pérdida
+de control sobre su tiempo.
 - que se debe hacer,
 - por que se creo la alarma,
 - que tan urgente es.
