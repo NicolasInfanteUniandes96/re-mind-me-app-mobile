@@ -55,15 +55,20 @@
                 android:layout_height="wrap_content"
                 android:text="@string/new_alarm_name_label" />
 
-            <TextView
-                style="@style/TextAppearance.ReMindMe.InputHint"
+            <EditText
+                android:id="@+id/et_alarm_name"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:background="@drawable/bg_rm_input"
+                android:hint="@string/new_alarm_name_hint"
+                android:imeOptions="actionNext"
+                android:inputType="textCapSentences"
                 android:paddingHorizontal="16dp"
                 android:paddingVertical="14dp"
-                android:text="@string/new_alarm_name_hint" />
+                android:textColor="@color/rm_text_primary"
+                android:textColorHint="#6E768A"
+                android:textSize="18sp" />
 
             <TextView
                 style="@style/TextAppearance.ReMindMe.FormLabel"
@@ -72,15 +77,20 @@
                 android:layout_marginTop="18dp"
                 android:text="@string/new_alarm_time_label" />
 
-            <TextView
-                style="@style/TextAppearance.ReMindMe.InputHint"
+            <EditText
+                android:id="@+id/et_alarm_time"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:background="@drawable/bg_rm_input"
+                android:hint="@string/new_alarm_time_hint"
+                android:imeOptions="actionNext"
+                android:inputType="time"
                 android:paddingHorizontal="16dp"
                 android:paddingVertical="14dp"
-                android:text="@string/new_alarm_time_hint" />
+                android:textColor="@color/rm_text_primary"
+                android:textColorHint="#6E768A"
+                android:textSize="18sp" />
 
             <TextView
                 style="@style/TextAppearance.ReMindMe.FormLabel"
@@ -89,17 +99,22 @@
                 android:layout_marginTop="18dp"
                 android:text="@string/new_alarm_context_label" />
 
-            <TextView
-                style="@style/TextAppearance.ReMindMe.InputHint"
+            <EditText
+                android:id="@+id/et_alarm_context"
                 android:layout_width="match_parent"
                 android:layout_height="92dp"
                 android:layout_marginTop="8dp"
                 android:background="@drawable/bg_rm_input"
                 android:gravity="top"
+                android:hint="@string/new_alarm_context_hint"
+                android:imeOptions="actionDone"
+                android:inputType="textCapSentences|textMultiLine"
                 android:paddingHorizontal="16dp"
                 android:paddingTop="14dp"
                 android:paddingBottom="12dp"
-                android:text="@string/new_alarm_context_hint" />
+                android:textColor="@color/rm_text_primary"
+                android:textColorHint="#6E768A"
+                android:textSize="18sp" />
 
             <TextView
                 style="@style/TextAppearance.ReMindMe.FormLabel"
